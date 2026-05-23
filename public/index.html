@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сбор информации из интернета</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="workspace">
+      <header class="header">
+        <div>
+          <h1>Сбор информации</h1>
+          <p>HTTP клиент и сервер на Node.js</p>
+        </div>
+      </header>
+
+      <section class="section">
+        <h2>Поиск URL</h2>
+
+        <form class="search-form" id="searchForm">
+          <input
+            id="keywordInput"
+            type="text"
+            placeholder="Введите ключевое слово"
+            autocomplete="off"
+          >
+          <button type="submit">Найти</button>
+        </form>
+
+        <p class="help" id="keywordsHelp">Загрузка ключевых слов...</p>
+        <div class="error" id="errorBox" hidden></div>
+      </section>
+
+      <section class="section" id="urlsSection" hidden>
+        <div class="section-title">
+          <h2>Список URL</h2>
+          <button id="downloadButton" type="button" disabled>Скачать выбранный</button>
+        </div>
+
+        <div class="url-list" id="urlList"></div>
+      </section>
+
+      <section class="section" id="progressSection" hidden>
+        <h2>Статус загрузки</h2>
+
+        <div class="progress-info">
+          <span id="progressText">Ожидание...</span>
+          <span id="sizeText">Размер: 0 Б</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">
+          <h2>Сохраненный контент</h2>
+          <button id="clearButton" type="button">Очистить</button>
+        </div>
+
+        <div class="saved-list" id="savedList"></div>
+      </section>
+
+      <section class="section" id="contentSection" hidden>
+        <h2>Просмотр контента</h2>
+        <p class="selected-url" id="selectedUrl"></p>
+        <pre class="content-view" id="contentView"></pre>
+      </section>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

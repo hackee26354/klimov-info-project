@@ -1,0 +1,17 @@
+{
+  "name": "internet-info-project",
+  "version": "1.0.0",
+  "description": "HTTP клиент и сервер для сбора информации из интернета",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "fetch",
+    "localstorage"
+  ],
+  "author": "",
+  "license": "MIT"
+}

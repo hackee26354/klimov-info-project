@@ -1,0 +1,18 @@
+{
+  "пример": [
+    "https://example.com/",
+    "https://www.iana.org/domains/reserved"
+  ],
+  "json": [
+    "https://raw.githubusercontent.com/typicode/demo/master/db.json",
+    "https://raw.githubusercontent.com/typicode/json-server/main/package.json"
+  ],
+  "текст": [
+    "https://raw.githubusercontent.com/nodejs/node/main/doc/api/http.md",
+    "https://raw.githubusercontent.com/nodejs/node/main/doc/api/fs.md"
+  ],
+  "github": [
+    "https://raw.githubusercontent.com/nodejs/node/main/README.md",
+    "https://raw.githubusercontent.com/mdn/content/main/README.md"
+  ]
+}
